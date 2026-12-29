@@ -1,0 +1,100 @@
+<svg width="960" height="300" viewBox="0 0 960 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sử Đại Doanh — Software Engineer, Backend, Systems and Cloud Infrastructure">
+  <defs>
+    <linearGradient id="bgDark" x1="0" y1="0" x2="960" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+    <linearGradient id="roleGrad" x1="36" y1="140" x2="460" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#818CF8" />
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="960" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.55" />
+    </linearGradient>
+    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(740 150) rotate(90) scale(180 260)">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.22" />
+      <stop offset="60%" stop-color="#6366F1" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 50) rotate(90) scale(140 240)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#090D16" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94A3B8" fill-opacity="0.14" />
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="958" height="298" rx="18" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="960" height="300" fill="url(#bgDark)" />
+    <rect x="0" y="0" width="960" height="300" fill="url(#dotGrid)" />
+    <rect x="0" y="0" width="960" height="300" fill="url(#glowRight)" />
+    <rect x="0" y="0" width="960" height="300" fill="url(#glowLeft)" />
+    <rect x="0" y="0" width="960" height="3.5" fill="url(#accentBar)" />
+
+    <!-- Eyebrow pill -->
+    <rect x="36" y="30" width="296" height="28" rx="14" fill="#1E293B" fill-opacity="0.8" stroke="#334155" stroke-width="1" />
+    <circle cx="54" cy="44" r="6" fill="#10B981" fill-opacity="0.24" />
+    <circle cx="54" cy="44" r="3.5" fill="#10B981" />
+    <text x="68" y="48" fill="#CBD5E1" font-family="Consolas, Menlo, Monaco, Liberation Mono, monospace" font-size="11.5" font-weight="600" letter-spacing="0.6">SOFTWARE ENGINEER · SALTO VIETNAM</text>
+
+    <!-- Display Name & Role -->
+    <text x="36" y="112" fill="#F8FAFC" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8">Sử Đại Doanh</text>
+    <text x="36" y="148" fill="url(#roleGrad)" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19.5" font-weight="600">Backend, Systems &amp; Cloud Infrastructure</text>
+
+    <!-- Bio -->
+    <text x="36" y="182" fill="#94A3B8" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">Building reliable backend services, modern web portals,</text>
+    <text x="36" y="204" fill="#94A3B8" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">MQTT messaging, and scalable AWS cloud infrastructure.</text>
+
+    <!-- Bottom Tech Pills -->
+    <g font-family="Consolas, Menlo, Monaco, Liberation Mono, monospace" font-size="11.5" font-weight="600">
+      <rect x="36" y="238" width="120" height="30" rx="8" fill="#1E293B" fill-opacity="0.85" stroke="#334155" stroke-width="1" />
+      <text x="96" y="257" fill="#E2E8F0" text-anchor="middle">Laravel · Django</text>
+
+      <rect x="163" y="238" width="116" height="30" rx="8" fill="#1E293B" fill-opacity="0.85" stroke="#334155" stroke-width="1" />
+      <text x="221" y="257" fill="#E2E8F0" text-anchor="middle">React · Next.js</text>
+
+      <rect x="286" y="238" width="88" height="30" rx="8" fill="#1E293B" fill-opacity="0.85" stroke="#334155" stroke-width="1" />
+      <text x="330" y="257" fill="#E2E8F0" text-anchor="middle">PostgreSQL</text>
+
+      <rect x="381" y="238" width="60" height="30" rx="8" fill="#1E293B" fill-opacity="0.85" stroke="#334155" stroke-width="1" />
+      <text x="411" y="257" fill="#E2E8F0" text-anchor="middle">MQTT</text>
+
+      <rect x="448" y="238" width="84" height="30" rx="8" fill="#1E293B" fill-opacity="0.85" stroke="#334155" stroke-width="1" />
+      <text x="490" y="257" fill="#E2E8F0" text-anchor="middle">Terraform</text>
+    </g>
+
+    <!-- Right Code Card -->
+    <rect x="556" y="30" width="368" height="238" rx="13" fill="#070B14" fill-opacity="0.94" stroke="#1E293B" stroke-width="1.2" />
+    <path d="M556 43 C556 35.82 561.82 30 569 30 H911 C918.18 30 924 35.82 924 43 V62 H556 V43 Z" fill="#0F172A" />
+    <line x1="556" y1="62" x2="924" y2="62" stroke="#1E293B" stroke-width="1" />
+    <circle cx="574" cy="46" r="4.5" fill="#EF4444" fill-opacity="0.88" />
+    <circle cx="590" cy="46" r="4.5" fill="#F59E0B" fill-opacity="0.88" />
+    <circle cx="606" cy="46" r="4.5" fill="#10B981" fill-opacity="0.88" />
+    <text x="740" y="50" fill="#64748B" text-anchor="middle" font-family="Consolas, Menlo, Monaco, Liberation Mono, monospace" font-size="11.5" font-weight="500">profile.ts</text>
+
+    <g font-family="Consolas, Menlo, Monaco, Liberation Mono, monospace" font-size="13">
+      <text x="574" y="88"><tspan fill="#C084FC">const</tspan> <tspan fill="#38BDF8">doanh</tspan> <tspan fill="#94A3B8">=</tspan> <tspan fill="#F8FAFC">{</tspan></text>
+      <text x="588" y="111"><tspan fill="#93C5FD">role</tspan><tspan fill="#64748B">:</tspan> <tspan fill="#86EFAC">"Software Engineer"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="588" y="134"><tspan fill="#93C5FD">company</tspan><tspan fill="#64748B">:</tspan> <tspan fill="#86EFAC">"Salto Vietnam"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="588" y="157"><tspan fill="#93C5FD">since</tspan><tspan fill="#64748B">:</tspan> <tspan fill="#86EFAC">"Jan 2024"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="588" y="180"><tspan fill="#93C5FD">focus</tspan><tspan fill="#64748B">:</tspan> <tspan fill="#F8FAFC">[</tspan><tspan fill="#FDE68A">"Backend"</tspan><tspan fill="#64748B">,</tspan> <tspan fill="#FDE68A">"Systems"</tspan><tspan fill="#64748B">,</tspan> <tspan fill="#FDE68A">"Cloud"</tspan><tspan fill="#F8FAFC">]</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="588" y="203"><tspan fill="#93C5FD">infra</tspan><tspan fill="#64748B">:</tspan> <tspan fill="#F8FAFC">[</tspan><tspan fill="#FDE68A">"Docker"</tspan><tspan fill="#64748B">,</tspan> <tspan fill="#FDE68A">"K8s"</tspan><tspan fill="#64748B">,</tspan> <tspan fill="#FDE68A">"IaC"</tspan><tspan fill="#F8FAFC">]</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="588" y="226"><tspan fill="#93C5FD">location</tspan><tspan fill="#64748B">:</tspan> <tspan fill="#86EFAC">"Vietnam"</tspan></text>
+      <text x="574" y="249"><tspan fill="#F8FAFC">}</tspan><tspan fill="#64748B">;</tspan></text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="958" height="298" rx="18" stroke="url(#borderGrad)" stroke-width="1.5" />
+</svg>

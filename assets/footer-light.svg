@@ -1,0 +1,13 @@
+<svg width="960" height="56" viewBox="0 0 960 56" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sử Đại Doanh — Engineering Profile Footer">
+  <defs>
+    <linearGradient id="footLineL" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="25%" stop-color="#0284C7" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#4F46E5" stop-opacity="0.7" />
+      <stop offset="75%" stop-color="#7C3AED" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="6" width="960" height="1.5" fill="url(#footLineL)" />
+  <text x="480" y="36" fill="#64748B" text-anchor="middle" font-family="Consolas, Menlo, Monaco, Liberation Mono, monospace" font-size="12.5" font-weight="500" letter-spacing="0.6">FOCUSED ON CLARITY, RELIABILITY &amp; CLEAN ENGINEERING  ·  VIETNAM</text>
+</svg>
