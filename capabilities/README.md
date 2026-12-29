@@ -12,7 +12,7 @@
 | **Backend & Real-Time Platforms** | Multi-tenant APIs (Laravel, Django, FastAPI, Node.js), Celery/Redis workers, WebSocket streams, JWT/2FA auth & reporting pipelines | [Read overview →](./backend-and-realtime-platforms.md) |
 | **Frontend & Web Architecture** | Multi-portal React/Vite Turborepo monorepos, Next.js web applications, typed OpenAPI contracts & Vitest guardrails | [Read overview →](./web-frontend-architecture.md) |
 | **MQTT & Telemetry Infrastructure** | TLS/ACL-hardened MQTT broker infrastructure for IoT devices, backend ingestion workers & live WebSocket dashboard fan-out | [Read overview →](./mqtt-and-data-infrastructure.md) |
-| **Cloud, IaC & DevOps** | Modular AWS Terraform (`terraform-sample v1.0.0`), Docker/ECS/EKS deployments, Nginx & OIDC CI/CD automation | [Read overview →](./cloud-iac-and-devops.md) |
+| **Cloud, IaC & DevOps** | Multi-cloud AWS & Azure Terraform (`terraform-sample v2.0.0` · 24 modules, 10 native tests), Docker/ECS/Container Apps, Nginx & OIDC CI/CD | [Read overview →](./cloud-iac-and-devops.md) |
 
 ---
 

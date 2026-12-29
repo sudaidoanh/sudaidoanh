@@ -53,10 +53,10 @@
     </td>
     <td width="50%" valign="top" align="center">
       <h3>Cloud, IaC &amp; DevOps</h3>
-      <p>Provisioning modular AWS Terraform infrastructure, containerized Docker/ECS/K8s deployments, Nginx, and automated OIDC CI/CD pipelines.</p>
+      <p>Provisioning modular AWS &amp; Azure Terraform infrastructure, containerized Docker/ECS/K8s deployments, Nginx, and automated OIDC CI/CD pipelines.</p>
       <br />
       <p align="center">
-        <img src="https://skillicons.dev/icons?i=terraform,aws,docker,kubernetes,nginx,githubactions,jenkins&theme=dark" alt="Terraform, AWS, Docker, Kubernetes, Nginx, GitHub Actions, Jenkins" height="34" />
+        <img src="https://skillicons.dev/icons?i=terraform,aws,azure,docker,kubernetes,nginx,githubactions&theme=dark" alt="Terraform, AWS, Azure, Docker, Kubernetes, Nginx, GitHub Actions" height="34" />
       </p>
       <p align="center"><sub><a href="./capabilities/cloud-iac-and-devops.md">Explore cloud &amp; IaC automation →</a></sub></p>
     </td>
@@ -112,7 +112,7 @@
     </tr>
     <tr>
       <td><b>Cloud, IaC &amp; DevOps Automation</b></td>
-      <td>Modular AWS Terraform (<a href="https://github.com/sudaidoanh/terraform-sample"><code>terraform-sample v1.0.0</code></a>), ECS/EKS, Docker, Nginx &amp; OIDC CI/CD</td>
+      <td>Multi-cloud AWS &amp; Azure Terraform (<a href="https://github.com/sudaidoanh/terraform-sample"><code>terraform-sample v2.0.0</code></a> · 24 modules, 10 tests), ECS/Container Apps, Docker &amp; OIDC CI/CD</td>
       <td align="center"><a href="./capabilities/cloud-iac-and-devops.md">Read →</a></td>
     </tr>
   </tbody>

@@ -30,7 +30,7 @@ flowchart TD
 
 ## What I Can Build
 
-- **Modular Infrastructure as Code (IaC):** Reusable **Terraform (HCL)** modules structured cleanly across `dev`, `staging`, and `production` environments with remote state backends and clear variable/output contracts.
+- **Modular Multi-Cloud IaC (`terraform-sample v2.0.0`):** 24 reusable **Terraform (HCL)** modules (**15 AWS + 9 Azure**) structured across isolated `staging` and `production` state roots, backed by **10 native mock-provider `terraform test` suites**, **TFLint (AWS + Azure rulesets)**, and **Trivy** CI security gates.
 - **Containerized Multi-Service Stacks:** Optimized multi-stage **Docker** images and composable **Docker Compose** setups covering local dev, mail/broker emulators, production services, and **GPU-accelerated** AI workloads.
 - **Orchestration & Traffic Routing:** **Kubernetes** workload deployments, **Nginx** reverse-proxy/TLS configuration, static asset optimization, and shared database service setups.
 - **CI/CD & Developer Experience:** End-to-end **GitHub Actions** workflows and **Jenkins** (`Jenkinsfile`) pipelines paired with clean `Makefile` targets and pre-commit hooks.
