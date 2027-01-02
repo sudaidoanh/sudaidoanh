@@ -75,6 +75,32 @@
 
 <br />
 
+<h2 align="center">Featured Open-Source Reference Systems</h2>
+
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="28%">System</th>
+      <th align="left" width="54%">Engineering Scope &amp; Verified Proof</th>
+      <th align="center" width="18%">Repositories</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Modular Enterprise SaaS</b><br /><sub><code>v0.11.0</code> · <code>v0.10.1</code></sub></td>
+      <td>Full-stack multi-tenant SaaS (<b>22 isolated bounded contexts</b>, <b>100% Strict Clean Architecture</b> + AST CI gates, 27-table PostgreSQL <code>FORCE RLS</code>, Primary/Replica + Redis 7 benchmarked at <b>400+ RPS</b> &amp; <b>500 WS</b> on 4 vCPU / 8 GB RAM, React Router v7 SSR + Mantine v8, <b>658 automated tests</b>).</td>
+      <td align="center"><a href="https://github.com/sudaidoanh/modular-saas-backend">Backend →</a><br /><a href="https://github.com/sudaidoanh/modular-saas-frontend">Frontend →</a><br /><a href="https://github.com/sudaidoanh/modular-saas-backend/blob/main/docs/BENCHMARKS.md">Benchmarks →</a></td>
+    </tr>
+    <tr>
+      <td><b>Multi-Cloud Terraform IaC</b><br /><sub><code>v2.0.0</code></sub></td>
+      <td>24 modular AWS (15) &amp; Azure (9) Terraform modules (VPC/VNet, ECS/Container Apps, RDS/PostgreSQL, Redis, SQS/Service Bus, Key Vault/Secrets), isolated staging &amp; prod roots, 10 native mock-provider tests, TFLint &amp; Trivy CI gates.</td>
+      <td align="center"><a href="https://github.com/sudaidoanh/terraform-sample">Terraform →</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<br />
+
 <h2 align="center">What I Can Build · Architecture Deep-Dives</h2>
 
 <p align="center">
